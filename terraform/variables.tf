@@ -22,8 +22,7 @@ variable "domains" {
   default = [
     "sales",
     "customers",
-    "products",
-    "marketing"
+    "products"
   ]
 }
 
